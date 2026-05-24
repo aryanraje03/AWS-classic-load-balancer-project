@@ -35,7 +35,7 @@ This project was completed as part of my **Cloud Learning Journey** to gain hand
 
 ## Project Architecture
 
-> [![Architecture Diagram](architecture/Architecture_Diagram.png)](architecture/Architecture_Diagram.png)
+> <img src="/Architecture/Architecture Diagram.png" width="1000">
 
 ```
           User (Browser)
@@ -88,8 +88,7 @@ echo "<h1>Classic Load Balancer Demo</h1>
 <p>Instance ID: $INSTANCE_ID</p>" > /var/www/html/index.html
 ```
 
-> [![EC2 Instances Running](screenshots/EC2_Instances.jpeg)](screenshots/EC2_Instances.jpeg)
-> 📸 *All 3 EC2 instances in Running state — us-east-1 (N. Virginia)*
+> <img src="/Screenshots/EC2 Instances.jpeg" width="1000">
 
 ---
 
@@ -102,8 +101,7 @@ Created a Security Group named **Server-SG** with the following inbound rules to
 | HTTP | TCP | 80 | Web traffic from Load Balancer |
 | SSH | TCP | 22 | Remote server management |
 
-> [![Security Group Rules](screenshots/Security_Group_Rules.jpeg)](screenshots/Security_Group_Rules.jpeg)
-> 📸 *Server-SG inbound rules — 5 permission entries configured*
+> <img src="/Screenshots/Security Group Rules.jpeg" width="1000">
 
 ---
 
@@ -122,8 +120,7 @@ Navigated to **EC2 → Load Balancers → Create Load Balancer → Classic Load 
 | VPC | vpc-0fac2c26549f04277 |
 | Region | us-east-1 |
 
-> [![Load Balancer Dashboard](screenshots/Load_Balancer_Dashboard.jpeg)](screenshots/Load_Balancer_Dashboard.jpeg)
-> 📸 *Demo-LB created — Classic type, visible in the Load Balancers dashboard*
+> <img src="/Screenshots/Load Balancer Dashboard.jpeg" width="1000">
 
 ---
 
@@ -141,8 +138,7 @@ Set up health checks so Demo-LB can continuously monitor the availability of all
 | Timeout | 2 seconds |
 | Interval | 5 seconds |
 
-> [![Health Check Configuration](screenshots/Health_Check.jpeg)](screenshots/Health_Check.jpeg)
-> 📸 *Health check settings configured on Demo-LB — Ping target: HTTP:80/index.html*
+> <img src="/Screenshots/Health Check.jpeg" width="1000">
 
 ---
 
@@ -166,22 +162,19 @@ Refreshed the page multiple times and observed the hostname changing on each ref
 
 **Refresh 1 → Hostname: ip-172-31-7-254.ec2.internal**
 
-> [![Server Output 1](screenshots/Server_1_Output.jpeg)](screenshots/Server_1_Output.jpeg)
-> 📸 *CLB routing request to Instance 1 — Hostname: ip-172-31-7-254.ec2.internal*
+> <img src="/Outputs/Server 1 Output.jpeg" width="1000">
 
 ---
 
 **Refresh 2 → Hostname: ip-172-31-2-16.ec2.internal**
 
-> [![Server Output 2](screenshots/Server_2_Output.jpeg)](screenshots/Server_2_Output.jpeg)
-> 📸 *CLB routing request to Instance 2 — Hostname: ip-172-31-2-16.ec2.internal*
+> <img src="/Outputs/Server 2 Output.jpeg" width="1000">
 
 ---
 
 **Refresh 3 → Hostname: ip-172-31-12-87.ec2.internal**
 
-> [![Server Output 3](screenshots/Server_3_Output.jpeg)](screenshots/Server_3_Output.jpeg)
-> 📸 *CLB routing request to Instance 3 — Hostname: ip-172-31-12-87.ec2.internal*
+> <img src="/Outputs/Server 3 Output.jpeg" width="1000">
 
 ---
 
